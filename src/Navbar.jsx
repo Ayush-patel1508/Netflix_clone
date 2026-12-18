@@ -1,6 +1,5 @@
 import React from 'react'
 import logo from './assets/logo2.png'
-import background from './assets/background.jpg';
 import './Navbar.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
