@@ -1,7 +1,6 @@
 import React from 'react'
 import './Signinpage.css'
 import logo from './assets/logo2.png'
-import background from './assets/background.jpg';
 import { useNavigate } from 'react-router-dom';
 
 const Signinpage = () => {
